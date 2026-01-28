@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <title>To-do List</title>
+    <script src="https://unpkg.com/feather-icons"></script>
+  <body>
+      <h1 class="title">Today Tasks</h1>
+
+    <main>
+        <div class="header-container">
+          <div class="container">
+            <input id="fieldTodo" class="input" type="text" autocomplete="off" placeholder="Type your task..." />
+            <button id="btnAdd" class="add-btn" onclick="addTarefa()"><i class="btn-icon" data-feather="plus-circle"></i>Add</button>
+          </div>
+        
+          <div id="inferiorbar" class="tag-level-container">
+            <div class="tags-container">
+              <input id="tagsInput" class="tags-input" autocomplete="off" placeholder="Add Tags. Ex: Tag1, Tag2," type="text">
+            </div>
+
+            <div class="level-container">
+              <div>
+                <button onclick="dropdown()" id="open-btn" class="dropdown-btn">Difficult<i class="btn-icon" data-feather="chevron-down"></i></button>
+                <div id="options" class="options-container">
+                  <ul>
+                    <li><button class="btn" value="Easy" data-color="#008815">Easy</button></li>
+                    <li><button class="btn" value="Medium" data-color="#e48500">Medium</button></li>
+                    <li><button class="btn" value="Hard" data-color="#FF1500">Hard</button></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      <div id="cardsContainer" class="cards-container">
+      </div>
+    
+    </main>
+    <script>
+      feather.replace();
+    </script>
+    <script src="src/script.js"></script>
+  </body>
+</html>
